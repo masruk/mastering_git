@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="749aabe4-bc54-42d5-be97-4dca5ab47bc3" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/mastering-git.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/hello.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test.js" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2896560949384501" />
+      <entry key="MS500" value="2.2052518548892452" />
+      <entry key="S2" value="3.5010247441807594" />
+      <entry key="S5" value="4.507247980491286" />
+      <entry key="S10" value="5.349916486592157" />
+      <entry key="S30" value="13.226426737472844" />
+      <entry key="S60" value="27.434202538170183" />
+      <entry key="M2" value="44.547985401440556" />
+      <entry key="M5" value="62.123688635446186" />
+      <entry key="M10" value="69.9208946058056" />
+      <entry key="M15" value="72.79349841627253" />
+      <entry key="M30" value="75.81679285906314" />
+      <entry key="H1" value="77.3878064991498" />
+      <entry key="H2" value="78.18867843375419" />
+      <entry key="H4" value="78.59302320317194" />
+      <entry key="D1" value="78.93198691481585" />
+      <entry key="W1" value="78.99027933718976" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.0623030928602168" />
+      <entry key="MS500" value="2.068713698758686" />
+      <entry key="S2" value="3.335798348638024" />
+      <entry key="S5" value="4.333912234935558" />
+      <entry key="S10" value="5.220885209279374" />
+      <entry key="S30" value="13.166504450764483" />
+      <entry key="S60" value="27.397301809814163" />
+      <entry key="M2" value="44.5240610305151" />
+      <entry key="M5" value="62.111140428494785" />
+      <entry key="M10" value="69.91385031260067" />
+      <entry key="M15" value="72.78860255158153" />
+      <entry key="M30" value="75.81423691331725" />
+      <entry key="H1" value="77.38649987895647" />
+      <entry key="H2" value="78.18801774608704" />
+      <entry key="H4" value="78.592690987312" />
+      <entry key="D1" value="78.9319312831251" />
+      <entry key="W1" value="78.99027138334851" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 4,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3FfkyMUDAf30gcbdFJ64GSsp5aN" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "Main",
+    "ignore.virus.scanning.warn.message": "true",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "G:/mastering-git",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-WS-261.25134.101" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="749aabe4-bc54-42d5-be97-4dca5ab47bc3" name="Changes" comment="" />
+      <created>1782473766374</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782473766374</updated>
+      <workItem from="1782473768010" duration="635000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
